@@ -1,12 +1,12 @@
 {
-  "benchmark_url": "https://github.com/LamentXU123/secpipw/actions/runs/41421632297/job/125198292671",
-  "generated_at": "2026-11-02T09:38:33.162457Z",
+  "benchmark_url": "https://github.com/LamentXU123/secpipw/actions/runs/42596595555/job/129090625655",
+  "generated_at": "2026-11-09T09:56:33.623324Z",
   "mode": "local wheelhouse install, --no-index, --no-deps, fresh --target per run",
   "primary_metric": "median",
   "records": [
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -23,7 +23,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-0-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2518514879999998,
+      "duration_seconds": 1.2632343949999978,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -33,7 +33,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -51,7 +51,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-0-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3319738,
+      "duration_seconds": 1.3596068430000017,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -61,7 +61,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -79,7 +79,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-0-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.753313459000012,
+      "duration_seconds": 4.684459330000003,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -89,7 +89,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -106,7 +106,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-0-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.711047936,
+      "duration_seconds": 4.641212195999998,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -116,7 +116,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -133,7 +133,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-0-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5625666630000126,
+      "duration_seconds": 0.590482195000007,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -143,7 +143,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -161,7 +161,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-0-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.5980503160000126,
+      "duration_seconds": 0.599015995000002,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -171,7 +171,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -189,7 +189,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-1-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.733656883000009,
+      "duration_seconds": 4.704303777999996,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -199,7 +199,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -216,7 +216,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-1-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.710171401999986,
+      "duration_seconds": 4.686165521000007,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -226,7 +226,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -243,7 +243,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-1-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5635167519999982,
+      "duration_seconds": 0.5644985779999985,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -253,7 +253,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -271,7 +271,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-1-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6043427609999981,
+      "duration_seconds": 0.6059446360000038,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -281,7 +281,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -299,7 +299,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-1-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.5877215149999984,
+      "duration_seconds": 1.3393386520000092,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -309,7 +309,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -326,7 +326,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-1-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2487283589999834,
+      "duration_seconds": 1.2592829179999967,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -336,7 +336,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -353,7 +353,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-2-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5614837800000032,
+      "duration_seconds": 0.5656986819999901,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -363,7 +363,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -381,7 +381,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-2-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.8323447629999805,
+      "duration_seconds": 0.6055087080000021,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -391,7 +391,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -409,7 +409,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-2-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.7506763720000151,
+      "duration_seconds": 1.351200942999995,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -419,7 +419,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -436,7 +436,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-2-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2578125489999934,
+      "duration_seconds": 1.2717724900000036,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -446,7 +446,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -463,7 +463,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-2-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.698884737000014,
+      "duration_seconds": 4.7286948189999976,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -473,7 +473,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -491,7 +491,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-2-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.816098699999998,
+      "duration_seconds": 4.784084870000001,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -501,7 +501,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -519,7 +519,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-3-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3243802009999968,
+      "duration_seconds": 1.3390126309999886,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -529,7 +529,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -546,7 +546,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-3-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2498959569999784,
+      "duration_seconds": 1.2631982510000057,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -556,7 +556,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -573,7 +573,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-3-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.7248701420000145,
+      "duration_seconds": 4.771336151,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -583,7 +583,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -601,7 +601,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-3-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.7517090690000146,
+      "duration_seconds": 4.740455257000008,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -611,7 +611,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -629,7 +629,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-3-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.5996230510000089,
+      "duration_seconds": 0.5956897980000093,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -639,7 +639,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -656,7 +656,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-3-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 1.0712938110000039,
+      "duration_seconds": 0.5717594200000065,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -666,7 +666,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -683,7 +683,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-4-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.740453363,
+      "duration_seconds": 4.671906153999998,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -693,7 +693,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -711,7 +711,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-4-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.79189614400002,
+      "duration_seconds": 4.743037524000002,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -721,7 +721,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -739,7 +739,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-4-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6053089040000259,
+      "duration_seconds": 0.615060181000004,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -749,7 +749,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -766,7 +766,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-4-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5637132900000097,
+      "duration_seconds": 0.571231209000004,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -776,7 +776,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -793,7 +793,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-4-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2562348710000037,
+      "duration_seconds": 1.2585533499999997,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -803,7 +803,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -821,7 +821,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-4-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3343674760000113,
+      "duration_seconds": 1.3506239569999963,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -831,7 +831,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -849,7 +849,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-5-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6104985609999858,
+      "duration_seconds": 0.5981517200000042,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -859,7 +859,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -876,7 +876,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-5-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5681093780000026,
+      "duration_seconds": 0.566511633999994,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -886,7 +886,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -903,7 +903,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-5-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2606251960000066,
+      "duration_seconds": 1.2780086770000025,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -913,7 +913,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -931,7 +931,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-5-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.334358801999997,
+      "duration_seconds": 1.3617680790000009,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -941,7 +941,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -959,7 +959,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-5-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.81282452100001,
+      "duration_seconds": 4.8726036029999875,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -969,7 +969,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -986,7 +986,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-5-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.841680824999997,
+      "duration_seconds": 4.646965577000003,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -996,7 +996,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1013,7 +1013,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-6-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.285722776,
+      "duration_seconds": 1.2855805990000135,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1023,7 +1023,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1041,7 +1041,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-6-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.379530939999995,
+      "duration_seconds": 1.317601355000022,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1051,7 +1051,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1069,7 +1069,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-6-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.920457049999982,
+      "duration_seconds": 4.737553656999978,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1079,7 +1079,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1096,7 +1096,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-6-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.690974834999992,
+      "duration_seconds": 4.626667907999973,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1106,7 +1106,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1123,7 +1123,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-6-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5648051940000016,
+      "duration_seconds": 0.5631198929999925,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -1133,7 +1133,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1151,7 +1151,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-6-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6006532369999888,
+      "duration_seconds": 0.594191152999997,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -1161,7 +1161,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1179,7 +1179,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-7-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.803016618999976,
+      "duration_seconds": 5.163558673000011,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1189,7 +1189,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1206,7 +1206,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-7-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.737331402999985,
+      "duration_seconds": 4.686672772999998,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1216,7 +1216,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1233,7 +1233,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-7-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.570472738999996,
+      "duration_seconds": 0.5642775930000141,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -1243,7 +1243,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1261,7 +1261,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-7-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6089208619999908,
+      "duration_seconds": 0.6193713859999832,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -1271,7 +1271,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1289,7 +1289,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-7-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3332619720000025,
+      "duration_seconds": 1.3723315189999994,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1299,7 +1299,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1316,7 +1316,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-7-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2661058189999892,
+      "duration_seconds": 1.2887861940000107,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1326,7 +1326,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1343,7 +1343,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-8-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.729831187000002,
+      "duration_seconds": 0.5662514719999763,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -1353,7 +1353,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1371,7 +1371,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-8-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6055916509999975,
+      "duration_seconds": 0.6096164680000129,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -1381,7 +1381,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1399,7 +1399,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-8-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3283843570000045,
+      "duration_seconds": 1.3462378899999976,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1409,7 +1409,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1426,7 +1426,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-8-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2623696699999982,
+      "duration_seconds": 1.3050766159999796,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1436,7 +1436,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1453,7 +1453,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-8-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.745143221000006,
+      "duration_seconds": 4.896671254000012,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1463,7 +1463,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1481,7 +1481,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-8-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.727290119999992,
+      "duration_seconds": 4.839290134999999,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1491,7 +1491,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1509,7 +1509,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-9-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.321439760000004,
+      "duration_seconds": 1.9685758689999773,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1519,7 +1519,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1536,7 +1536,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-9-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2526777999999865,
+      "duration_seconds": 1.3949963000000025,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1546,7 +1546,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1563,7 +1563,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-9-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.684003052999998,
+      "duration_seconds": 4.737665290999985,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1573,7 +1573,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1591,7 +1591,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-9-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.7433823729999745,
+      "duration_seconds": 4.96892728200001,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1601,7 +1601,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1619,7 +1619,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-9-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6017465399999651,
+      "duration_seconds": 0.627584885999994,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -1629,7 +1629,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1646,7 +1646,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-9-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5611520450000285,
+      "duration_seconds": 0.5786898730000019,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -1656,7 +1656,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1673,7 +1673,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-10-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.731642641000008,
+      "duration_seconds": 4.782694469000006,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1683,7 +1683,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1701,7 +1701,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-10-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.7553550449999875,
+      "duration_seconds": 4.865281183000008,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1711,7 +1711,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1729,7 +1729,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-10-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6017929280000089,
+      "duration_seconds": 0.6239506010000184,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -1739,7 +1739,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1756,7 +1756,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-10-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.563444402000016,
+      "duration_seconds": 0.575387338000013,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -1766,7 +1766,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1783,7 +1783,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-10-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2508506870000247,
+      "duration_seconds": 1.2923550859999864,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1793,7 +1793,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1811,7 +1811,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-10-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3268769700000007,
+      "duration_seconds": 1.3878625780000107,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1821,7 +1821,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1839,7 +1839,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-11-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6009433849999937,
+      "duration_seconds": 0.6130191450000098,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -1849,7 +1849,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1866,7 +1866,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-11-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5844590699999799,
+      "duration_seconds": 0.5749301529999968,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -1876,7 +1876,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1893,7 +1893,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-11-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2525721829999839,
+      "duration_seconds": 1.2929089890000114,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1903,7 +1903,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1921,7 +1921,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-11-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3285704090000081,
+      "duration_seconds": 1.3924662640000065,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -1931,7 +1931,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -1949,7 +1949,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-11-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.771122734000016,
+      "duration_seconds": 4.790421969000022,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1959,7 +1959,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -1976,7 +1976,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-11-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 5.0904946480000035,
+      "duration_seconds": 4.904657362999984,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -1986,7 +1986,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2003,7 +2003,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-12-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2568921650000107,
+      "duration_seconds": 1.3135276569999803,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2013,7 +2013,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2031,7 +2031,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-12-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3259515379999698,
+      "duration_seconds": 1.3741521729999988,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2041,7 +2041,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2059,7 +2059,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-12-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.737305610999954,
+      "duration_seconds": 4.778046657000004,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2069,7 +2069,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2086,7 +2086,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-12-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.680707008000013,
+      "duration_seconds": 4.760472652000004,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2096,7 +2096,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2113,7 +2113,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-12-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.56479049699999,
+      "duration_seconds": 0.592467035999988,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -2123,7 +2123,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2141,7 +2141,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-12-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6050041679999936,
+      "duration_seconds": 0.6206034479999971,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -2151,7 +2151,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2169,7 +2169,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-13-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.7541432970000415,
+      "duration_seconds": 5.019982944999981,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2179,7 +2179,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2196,7 +2196,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-13-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.693204613000034,
+      "duration_seconds": 4.980531928999994,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2206,7 +2206,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2223,7 +2223,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-13-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5605299059999993,
+      "duration_seconds": 0.577211205999987,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -2233,7 +2233,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2251,7 +2251,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-13-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6015952199999788,
+      "duration_seconds": 0.6222884080000028,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -2261,7 +2261,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2279,7 +2279,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-13-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3313478839999675,
+      "duration_seconds": 1.3623308020000024,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2289,7 +2289,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2306,7 +2306,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-13-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.9307097059999592,
+      "duration_seconds": 1.2845374689999858,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2316,7 +2316,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2333,7 +2333,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-14-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.6605173319999835,
+      "duration_seconds": 0.5837852450000014,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -2343,7 +2343,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2361,7 +2361,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-14-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6930206459999795,
+      "duration_seconds": 0.6201090890000103,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -2371,7 +2371,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2389,7 +2389,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-14-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3668076530000235,
+      "duration_seconds": 1.3561661390000097,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2399,7 +2399,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2416,7 +2416,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-14-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2788312659999974,
+      "duration_seconds": 1.2725762660000157,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2426,7 +2426,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2443,7 +2443,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-14-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.7510572190000175,
+      "duration_seconds": 4.807562039999993,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2453,7 +2453,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2471,7 +2471,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-14-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.812153352999985,
+      "duration_seconds": 4.833059944000013,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2481,7 +2481,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2499,7 +2499,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-15-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3278699319999987,
+      "duration_seconds": 1.934798652000012,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2509,7 +2509,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2526,7 +2526,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-15-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2533818420000102,
+      "duration_seconds": 1.4841642609999894,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2536,7 +2536,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2553,7 +2553,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-15-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.700890203999961,
+      "duration_seconds": 5.004270434999967,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2563,7 +2563,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2581,7 +2581,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-15-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.754169056000023,
+      "duration_seconds": 4.844393977999971,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2591,7 +2591,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2609,7 +2609,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-15-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.5997632450000197,
+      "duration_seconds": 0.6252411589999838,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -2619,7 +2619,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2636,7 +2636,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-15-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5616985880000129,
+      "duration_seconds": 0.5817198010000197,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -2646,7 +2646,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2663,7 +2663,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-16-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.7812281540000185,
+      "duration_seconds": 4.78998775499997,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2673,7 +2673,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2691,7 +2691,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-16-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.7201722570000015,
+      "duration_seconds": 4.804633258000024,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2701,7 +2701,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2719,7 +2719,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-16-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6017802640000127,
+      "duration_seconds": 0.6264969659999906,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -2729,7 +2729,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2746,7 +2746,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-16-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5605812869999909,
+      "duration_seconds": 0.5731079900000395,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -2756,7 +2756,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2773,7 +2773,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-16-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2524331320000215,
+      "duration_seconds": 1.2863399029999982,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2783,7 +2783,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2801,7 +2801,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-16-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3259576809999771,
+      "duration_seconds": 1.3839892049999776,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2811,7 +2811,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2829,7 +2829,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-17-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6042595029999802,
+      "duration_seconds": 0.6301382359999934,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -2839,7 +2839,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2856,7 +2856,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-17-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5621533149999891,
+      "duration_seconds": 0.5754190999999764,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -2866,7 +2866,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2883,7 +2883,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-17-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.2628424750000136,
+      "duration_seconds": 1.3853090820000489,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2893,7 +2893,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2911,7 +2911,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-17-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3295007039999973,
+      "duration_seconds": 2.043742774000009,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -2921,7 +2921,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -2939,7 +2939,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-17-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.743653328999983,
+      "duration_seconds": 5.197350113000027,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2949,7 +2949,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2966,7 +2966,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-17-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.722721856000021,
+      "duration_seconds": 4.795204171000023,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -2976,7 +2976,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -2993,7 +2993,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-18-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.5698846710000112,
+      "duration_seconds": 1.2911280800000213,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -3003,7 +3003,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -3021,7 +3021,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-18-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.7145191719999957,
+      "duration_seconds": 1.402605006999977,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -3031,7 +3031,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -3049,7 +3049,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-18-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.75225610199999,
+      "duration_seconds": 4.870237479000025,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -3059,7 +3059,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -3076,7 +3076,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-18-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.69055959100001,
+      "duration_seconds": 4.981255954000005,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -3086,7 +3086,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -3103,7 +3103,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-18-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5641497880000088,
+      "duration_seconds": 0.6274405780000052,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -3113,7 +3113,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -3131,7 +3131,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-18-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6024324299999648,
+      "duration_seconds": 0.801677820000009,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -3141,7 +3141,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -3159,7 +3159,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-19-scipy-spip-target",
         "scipy"
       ],
-      "duration_seconds": 4.725944067,
+      "duration_seconds": 5.131276668999988,
       "label": "spip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -3169,7 +3169,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -3186,7 +3186,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-19-scipy-pip-target",
         "scipy"
       ],
-      "duration_seconds": 4.707729787999995,
+      "duration_seconds": 4.876686328999995,
       "label": "pip",
       "pair": "scipy",
       "requirement": "scipy",
@@ -3196,7 +3196,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -3213,7 +3213,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-19-uv-pip-target",
         "uv"
       ],
-      "duration_seconds": 0.5622261369999819,
+      "duration_seconds": 0.5849194710000347,
       "label": "pip",
       "pair": "uv",
       "requirement": "uv",
@@ -3223,7 +3223,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -3241,7 +3241,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-19-uv-spip-target",
         "uv"
       ],
-      "duration_seconds": 0.6021147980000023,
+      "duration_seconds": 0.6142400009999847,
       "label": "spip",
       "pair": "uv",
       "requirement": "uv",
@@ -3251,7 +3251,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "secpipw",
         "install",
@@ -3269,7 +3269,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-19-opencv-python-spip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.3278120350000222,
+      "duration_seconds": 1.370215958000017,
       "label": "spip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -3279,7 +3279,7 @@
     },
     {
       "command": [
-        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
         "-m",
         "pip",
         "install",
@@ -3296,7 +3296,7 @@
         "/home/runner/work/secpipw/secpipw/.tmp-benchmark/run-19-opencv-python-pip-target",
         "opencv-python"
       ],
-      "duration_seconds": 1.270241712000029,
+      "duration_seconds": 1.3055563519999964,
       "label": "pip",
       "pair": "opencv-python",
       "requirement": "opencv-python",
@@ -3317,125 +3317,125 @@
       "key": "opencv-python",
       "label": "opencv-python",
       "overhead": {
-        "avg_percent": 5.963336771580479,
-        "avg_seconds": 0.07803224244999929,
-        "median_percent": 5.811571958581874,
-        "median_seconds": 0.07307193699998038
+        "avg_percent": 11.649142260053386,
+        "avg_seconds": 0.1518867177499983,
+        "median_percent": 6.1131244479019395,
+        "median_seconds": 0.07871033150000528
       },
       "pip": {
-        "avg": 1.3085332162,
-        "max": 1.9307097059999592,
-        "median": 1.257352357000002,
-        "min": 1.2487283589999834
+        "avg": 1.3038446467500022,
+        "max": 1.4841642609999894,
+        "median": 1.2875630485000045,
+        "min": 1.2585533499999997
       },
       "ratio": {
-        "avg": 1.0596333677158047,
-        "avg_label": "x1.0596",
-        "median": 1.0581157195858188,
-        "median_label": "x1.0581"
+        "avg": 1.1164914226005338,
+        "avg_label": "x1.1165",
+        "median": 1.0611312444790193,
+        "median_label": "x1.0611"
       },
       "requirement": "opencv-python",
       "spip": {
-        "avg": 1.3865654586499994,
-        "max": 1.7506763720000151,
-        "median": 1.3304242939999824,
-        "min": 1.321439760000004
+        "avg": 1.4557313645000005,
+        "max": 2.043742774000009,
+        "median": 1.3662733800000098,
+        "min": 1.317601355000022
       }
     },
     {
       "key": "scipy",
       "label": "scipy",
       "overhead": {
-        "avg_percent": 0.5748134327476564,
-        "avg_seconds": 0.02725615749999477,
-        "median_percent": 0.781097754394217,
-        "median_seconds": 0.03684348200001608
+        "avg_percent": 1.6660293032490374,
+        "avg_seconds": 0.07978387815000776,
+        "median_percent": 1.2384245320746685,
+        "median_seconds": 0.05915972950000281
       },
       "pip": {
-        "avg": 4.741739831950004,
-        "max": 5.0904946480000035,
-        "median": 4.7168848960000105,
-        "min": 4.680707008000013
+        "avg": 4.788864037049995,
+        "max": 5.004270434999967,
+        "median": 4.777015310000003,
+        "min": 4.626667907999973
       },
       "ratio": {
-        "avg": 1.0057481343274766,
-        "avg_label": "x1.0057",
-        "median": 1.007810977543942,
-        "median_label": "x1.0078"
+        "avg": 1.0166602930324904,
+        "avg_label": "x1.0167",
+        "median": 1.0123842453207468,
+        "median_label": "x1.0124"
       },
       "requirement": "scipy",
       "spip": {
-        "avg": 4.768995989449999,
-        "max": 4.920457049999982,
-        "median": 4.753728378000027,
-        "min": 4.7201722570000015
+        "avg": 4.868647915200003,
+        "max": 5.197350113000027,
+        "median": 4.836175039500006,
+        "min": 4.684459330000003
       }
     },
     {
       "key": "uv",
       "label": "uv",
       "overhead": {
-        "avg_percent": 2.6389105807466726,
-        "avg_seconds": 0.01591460359999386,
-        "median_percent": 6.859042353305089,
-        "median_seconds": 0.038658592999979646
+        "avg_percent": 7.957386965408028,
+        "avg_seconds": 0.04594956684999829,
+        "median_percent": 7.3122487189909835,
+        "median_seconds": 0.04205703799998872
       },
       "pip": {
-        "avg": 0.6030747580500005,
-        "max": 1.0712938110000039,
-        "median": 0.5636150210000039,
-        "min": 0.5605299059999993
+        "avg": 0.5774454233500024,
+        "max": 0.6274405780000052,
+        "median": 0.5751587455000049,
+        "min": 0.5631198929999925
       },
       "ratio": {
-        "avg": 1.0263891058074668,
-        "avg_label": "x1.0264",
-        "median": 1.068590423533051,
-        "median_label": "x1.0686"
+        "avg": 1.0795738696540802,
+        "avg_label": "x1.0796",
+        "median": 1.0731224871899099,
+        "median_label": "x1.0731"
       },
       "requirement": "uv",
       "spip": {
-        "avg": 0.6189893616499944,
-        "max": 0.8323447629999805,
-        "median": 0.6022736139999836,
-        "min": 0.5980503160000126
+        "avg": 0.6233949902000007,
+        "max": 0.801677820000009,
+        "median": 0.6172157834999936,
+        "min": 0.594191152999997
       }
     }
   ],
   "source": {
     "job_name": "install-benchmark",
-    "job_url": "https://github.com/LamentXU123/secpipw/actions/runs/41421632297/job/125198292671",
+    "job_url": "https://github.com/LamentXU123/secpipw/actions/runs/42596595555/job/129090625655",
     "repository": "LamentXU123/secpipw",
     "run_attempt": "1",
-    "run_id": "41421632297",
-    "run_url": "https://github.com/LamentXU123/secpipw/actions/runs/41421632297"
+    "run_id": "42596595555",
+    "run_url": "https://github.com/LamentXU123/secpipw/actions/runs/42596595555"
   },
   "summary": {
     "key": "opencv-python",
     "label": "opencv-python",
     "overhead": {
-      "avg_percent": 5.963336771580479,
-      "avg_seconds": 0.07803224244999929,
-      "median_percent": 5.811571958581874,
-      "median_seconds": 0.07307193699998038
+      "avg_percent": 11.649142260053386,
+      "avg_seconds": 0.1518867177499983,
+      "median_percent": 6.1131244479019395,
+      "median_seconds": 0.07871033150000528
     },
     "pip": {
-      "avg": 1.3085332162,
-      "max": 1.9307097059999592,
-      "median": 1.257352357000002,
-      "min": 1.2487283589999834
+      "avg": 1.3038446467500022,
+      "max": 1.4841642609999894,
+      "median": 1.2875630485000045,
+      "min": 1.2585533499999997
     },
     "ratio": {
-      "avg": 1.0596333677158047,
-      "avg_label": "x1.0596",
-      "median": 1.0581157195858188,
-      "median_label": "x1.0581"
+      "avg": 1.1164914226005338,
+      "avg_label": "x1.1165",
+      "median": 1.0611312444790193,
+      "median_label": "x1.0611"
     },
     "requirement": "opencv-python",
     "spip": {
-      "avg": 1.3865654586499994,
-      "max": 1.7506763720000151,
-      "median": 1.3304242939999824,
-      "min": 1.321439760000004
+      "avg": 1.4557313645000005,
+      "max": 2.043742774000009,
+      "median": 1.3662733800000098,
+      "min": 1.317601355000022
     }
   },
   "warmups": 1
